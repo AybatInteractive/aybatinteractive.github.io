@@ -1,0 +1,15 @@
+:root {
+  --aybat-bg: #0B0A14;
+  --aybat-surface: #161522;
+  --aybat-text: #FFFFFF;
+  --aybat-muted: #B8B6C8;
+  --aybat-iridescent-1: #EEC6FF;
+  --aybat-iridescent-2: #A38AE9;
+  --aybat-iridescent-3: #729DDB;
+  --aybat-iridescent-4: #79DBD1;
+  --aybat-iridescent-5: #E4EAB1;
+  --aybat-gradient: linear-gradient(290deg, #EEC6FF 0%, #A38AE9 25%, #729DDB 50%, #79DBD1 75%, #E4EAB1 100%);
+  --aybat-font-display: "Barlow Condensed", sans-serif;
+  --aybat-font-body: "Inter", sans-serif;
+  --aybat-font-mono: "IBM Plex Mono", monospace;
+}
